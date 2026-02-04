@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    // اللغة اللي هيحوّل لها الكود
+    "target": "ES6",
+
+    // نوع الموديول (للتوافق مع Node.js)
+    "module": "commonjs",
+
+    // طريقة حل الموديولات
+    "moduleResolution": "node",
+
+    // المجلد اللي هيخرج فيه الكود المحوّل
+    "outDir": "./dist",
+
+    // مجلد الكود المصدر
+    "rootDir": "./src",
+
+    // يسمح بالاستيراد من ملفات CommonJS بطريقة ES Module
+    "esModuleInterop": true,
+
+    // يجبر على تطابق حالة الحروف في أسماء الملفات
+    "forceConsistentCasingInFileNames": true,
+
+    /* التحقق من الأنواع */
+
+    // تفعيل الوضع الصارم بكل خصائصه
+    "strict": true,
+
+    // يمنع استخدام any بدون تصريح
+    "noImplicitAny": true,
+
+    // يمنع وجود متغيرات غير مستخدمة
+    "noUnusedLocals": true,
+
+    // يمنع وجود معاملات غير مستخدمة في الدوال
+    "noUnusedParameters": true,
+
+    // يجبر على أن كل دالة ترجع قيمة في كل الحالات
+    "noImplicitReturns": true,
+
+    // ⚠️ يُفضّل تركها false مع الإعدادات الصارمة
+    // بتسمح بوجود كود مش ممكن الوصول ليه (مثلاً بعد return)
+    "allowUnreachableCode": false
+  }
+}
